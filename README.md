@@ -1,3 +1,5 @@
+![MK-SkyPulse — project banner](assets/banner.svg)
+
 # MK SkyPulse
 
 **Weather & Activity Planning Dashboard**
